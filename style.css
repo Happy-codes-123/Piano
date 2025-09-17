@@ -1,0 +1,42 @@
+body{
+     font-family: "Oswald", sans-serif ;
+     text-align: center;
+     background: linear-gradient(to right,lightcoral,lightblue);
+
+}
+h1{
+     margin: 20px;
+     color: #333;
+}
+.piano{
+     display: flex;
+     justify-content: center;
+     margin-top: 40px'
+
+}
+.key{
+     width: 80px;
+     height: 200px;
+     margin: 5px;
+     border-radius: 10px;
+     display: flex;
+     align-items:flex-end ;
+     justify-content: center;
+     font-weight: bold;
+     color: black;
+     cursor: pointer;
+     transition: transform 0.s ease;
+     padding: 5px;
+
+}
+.key:hover{
+     transform: scale(1.05);
+
+}
+.key:nth-child(1){ background-color: #ff6b6b;}
+.key:nth-child(2){ background-color: #feca57;}
+.key:nth-child(3){ background-color: #1dd1a1;}
+.key:nth-child(4){ background-color: #54a0ff;}
+.key:nth-child(5){ background-color: #5f27cd;}
+.key:nth-child(6){ background-color: #ff6b6b;}
+.key:nth-child(7){ background-color: #48dbfb;}
